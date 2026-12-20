@@ -40,7 +40,7 @@ jobs:
           mkdir -p private
           echo throwaway-key-pass > private/signing-password.txt
           keytool -genkeypair -keystore private/passvault-release.jks -storetype JKS -storepass:file private/signing-password.txt -keypass:file private/signing-password.txt -alias passvault -keyalg RSA -keysize 2048 -validity 1 -dname CN=Verify
-          python3 tools/build.py
+          sudo python3 tools/build.py
       - name: Download the published APK
         run: gh release download "${{ github.event.release.tag_name || inputs.tag }}" --pattern '*.apk' --dir published
         env:
