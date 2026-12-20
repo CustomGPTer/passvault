@@ -8,6 +8,29 @@
 
 <p align="center"><img src="screens/passvault-1.webp" width="220" alt="PassVault screen 1"> <img src="screens/passvault-2.webp" width="220" alt="PassVault screen 2"> <img src="screens/passvault-3.webp" width="220" alt="PassVault screen 3"></p>
 
+## Open source
+
+PassVault is free and open source under the [GNU GPL version 3](LICENSE), with the additional terms in [NOTICE](NOTICE). Anyone can read the code, check what it does and build it themselves.
+
+- **Source code:** the [`PassVault/`](PassVault/) folder.
+- **How it is secured:** [SECURITY.md](SECURITY.md) explains what it protects against and how.
+- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds PassVault from this code and confirms the published APK matches it file for file (apart from its signature).
+- **Forks are welcome,** but they must keep the credit "Based on PassVault by Jonathan Jackson – torusapps.com" in their About screen, use their own name and icon, and stay under GPL-3.0.
+- **Questions and ideas:** [Torus Apps community](https://github.com/CustomGPTer/torus-community/discussions).
+
+### Build it yourself
+
+Python 3, JDK 21 and the Android SDK (build tools 37.0.0, platform 37.2), on Linux or WSL. Make a `toolchain` folder in `PassVault` holding `jdk`, `sdk/build-tools/37.0.0`, `sdk/platforms/android-37.2` and `ecj-3.42.0.jar` (links are fine), then:
+
+```
+cd PassVault
+python3 tools/test.py
+python3 tools/build.py
+python3 ../.github/verify_apk.py PassVault.apk dist/PassVault_1.0.4.apk
+```
+
+`tools/build.py` signs with `private/passvault-release.jks` (password in `private/signing-password.txt`); for your own build, make a throwaway key there with keytool, alias `passvault`. The last line compares your build with an APK downloaded from torusapps.com or the Releases page.
+
 ## About PassVault
 
 PassVault keeps your passwords, recovery codes, notes, cards and Wi-Fi keys in one encrypted vault on your phone, with a password generator, an offline authenticator, autofill and encrypted backups. It has no internet permission.

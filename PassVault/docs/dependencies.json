@@ -1,0 +1,14 @@
+[
+  {
+    "filename": "bcprov-jdk18on-1.87.jar",
+    "sha256": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa"
+  },
+  {
+    "filename": "json-20250517.jar",
+    "sha256": "3ea61b2a06e31edf1c91134fe9106b0ebb16628be169f3db75bc7a2b06b45796"
+  },
+  {
+    "filename": "zxing-core-3.5.4.jar",
+    "sha256": "71de5d89341b5fcf5dd89da7f44e84d825d0e084cdf3ec77c9abe26b0f0ceb13"
+  }
+]

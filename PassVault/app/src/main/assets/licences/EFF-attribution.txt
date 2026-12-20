@@ -1,0 +1,5 @@
+EFF Large Wordlist for Passphrases
+Electronic Frontier Foundation, 2016
+https://www.eff.org/dice
+Source: https://www.eff.org/files/2016/07/18/eff_large_wordlist.txt
+Creative Commons Attribution 3.0 Unported. Included without modification.

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.1",
+  "versionCode": 2,
+  "package": "com.jonjackson.passvault",
+  "minimumSdk": 30,
+  "targetSdk": 35,
+  "internetPermission": false,
+  "coreChecks": 1267,
+  "androidSimulationExecutions": 48,
+  "physicalDeviceTested": false,
+  "independentlyAudited": false,
+  "legacyVaultFixture": "original 1.0.0 Crypto.java",
+  "offlineRecoveryRebuildPassed": true,
+  "signingCertificateSha256": "e3e14c08901666052cb0c24295155730bc6ddf3fd17175965c6debb1478cb8cb",
+  "apkSha256": "666e54eee3a71f51290f8aa105689fc106b188a44059d59631cc12e35a58796c"
+}

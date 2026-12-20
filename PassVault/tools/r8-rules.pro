@@ -1,0 +1,9 @@
+-keep class com.jonjackson.passvault.** { *; }
+-dontwarn java.lang.management.**
+-dontwarn javax.management.**
+-dontwarn javax.naming.**
+-dontwarn javax.security.**
+-dontwarn java.awt.**
+-dontwarn org.bouncycastle.jsse.**
+-dontobfuscate
+-keepattributes InnerClasses,EnclosingMethod,Signature

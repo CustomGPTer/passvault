@@ -1,0 +1,7 @@
+PassVault 1.0.1
+PASS: full recovery ZIP extracted into a fresh directory.
+PASS: all 1,267 offline checks passed from the extracted bundle.
+PASS: offline APK build, original signing identity and alignment verification.
+PASS: every APK ZIP entry is byte-for-byte identical between the release and fresh rebuild. ZIP timestamps/signature blocks can differ between builds.
+Release APK SHA-256: 666e54eee3a71f51290f8aa105689fc106b188a44059d59631cc12e35a58796c
+Fresh build APK SHA-256: d64cbc7dd4740f8598558dedba378d5e075a052571c0e3e3224b4b8c453b3178

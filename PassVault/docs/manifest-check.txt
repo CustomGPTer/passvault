@@ -1,0 +1,1 @@
+PASS: com.jonjackson.passvault; version 1.0.1 (2); minimum API 30; target API 35; no INTERNET permission.
